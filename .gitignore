@@ -1,0 +1,12 @@
+# ===== React front-end =====
+front-end/node_modules/
+front-end/build/
+front-end/dist/
+front-end/*.log
+front-end/.env
+front-end/.DS_Store
+
+# ===== PHP back-end =====
+back-end/vendor/
+back-end/*.log
+back-end/.env
